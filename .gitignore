@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Datos crudos del proyecto (se depositan en Zenodo)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/manifest.json
